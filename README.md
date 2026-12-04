@@ -1,105 +1,67 @@
-::: {align="center"}
-# GANESH
+<div align="center">
 
-**Software Developer · Backend Engineering · Product Development**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=05070E&height=170&text=GANESH&fontColor=E6EDF3&fontSize=52&fontAlignY=42&desc=Backend-leaning%20full-stack%20developer%20%C2%B7%20Product%20builder&descColor=7AA2F7&descSize=16&descAlignY=66" alt="Ganesh — Backend-leaning full-stack developer and product builder" width="100%" />
 
-I turn ideas into practical software --- building web applications,
-backend systems, and digital products with a focus on clean architecture
-and real-world usability.
+**I like owning a problem end to end:** shaping the product, modelling the data, building the API, and shipping something people can actually use.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ganesa14.zonio.co.in-153f4b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ganesa14.zonio.co.in/)
-[![GitHub](https://img.shields.io/badge/GITHUB-GANESA14-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GANESA14)
-:::
+[Portfolio](https://ganesa14.zonio.co.in/) · [GitHub](https://github.com/GANESA14) · [Instagram](https://www.instagram.com/savage_codee/)
 
-------------------------------------------------------------------------
+</div>
+
+---
 
 ## About
 
-I'm a BCA graduate and software developer based in Coimbatore, India. I
-enjoy working across the software development process --- understanding
-a problem, shaping the product, designing the data model, building APIs,
-and delivering the application.
+I'm a BCA graduate and software developer based in Coimbatore, India.
 
-I'm particularly interested in **backend engineering, product
-architecture, and building software that businesses can actually use.**
+My centre of gravity is the backend: APIs, relational data models, and the less glamorous parts of a product like authentication, roles, and deployment. I'm drawn to business software and SaaS, where the real challenge is making a system that stays clear and maintainable as it grows.
 
--   Building web applications and business-focused software.
--   Working with backend systems, APIs, and relational databases.
--   Exploring SaaS products, reusable platforms, and configurable
-    workflows.
--   Interested in AI-assisted development, automation, and practical AI
-    integration.
--   Always learning by designing, building, testing, and improving.
+I learn by building, shipping, and fixing what I got wrong the first time.
 
-## What I Work With
+## Stack
 
-  Area                   Technologies
-  ---------------------- ---------------------------------------
-  Backend                Go, PHP, CodeIgniter 4
-  Frontend               JavaScript, React, Next.js, HTML, CSS
-  Mobile                 Flutter; exploring React Native
-  Databases & Services   PostgreSQL, Firebase
-  Infrastructure         Linux, Nginx, Cloudflare
-  Tools                  Git, GitHub, VS Code
+| | |
+|:--|:--|
+| **Backend** | <img src="https://skillicons.dev/icons?i=go,php,codeigniter&theme=dark" alt="Go, PHP, CodeIgniter 4" height="40" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css&theme=dark" alt="JavaScript, React, Next.js, HTML, CSS" height="40" /> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Flutter" height="40" /> &nbsp; *exploring React Native* |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,firebase&theme=dark" alt="PostgreSQL, Firebase" height="40" /> |
+| **Infrastructure** | <img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare&theme=dark" alt="Linux, Nginx, Cloudflare" height="40" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" height="40" /> |
 
-## Selected Work & Product Exploration
+## Selected Work
 
-### Zonio --- Education Technology
+| Product | What it is | Status |
+|:--|:--|:--|
+| **[Zonio](https://www.zonio.co.in/)** | A school-focused digital platform, built around simplifying communication and everyday workflows for educational institutions. | Public site |
+| **[Namma Pathaneer](https://pathaneer.zonio.co.in/)** | A web presence for a traditional pathaneer business, bringing a local product and brand online. | Public site |
+| **Orvex** | Office pantry ordering and administration, with employee and admin workflows, real-time updates, and role-based access. | Concept, in exploration |
+| **Fruitingo** | An organic-products commerce concept, with a maintainable backend foundation for a growing store. | Concept, in exploration |
 
-A school-focused digital platform and web presence. Interested in
-building practical tools that simplify communication and everyday
-workflows for educational institutions.
+<sub>Not every entry is a released product. Some are ongoing explorations, and I'd rather label them honestly.</sub>
 
-[Visit Zonio](https://www.zonio.co.in/)
+## Currently Exploring
 
-### Orvex --- Workplace Pantry Platform
-
-A product concept for simplifying office pantry ordering and
-administration, with employee and admin workflows, real-time updates,
-and role-based access.
-
-### Fruitingo --- E-commerce
-
-An organic-products commerce concept, exploring product experiences and
-a maintainable backend foundation for a growing online store.
-
-### Namma Pathaneer --- Local Business Website
-
-A digital presence for a traditional pathaneer business, bringing a
-local product and business identity online.
-
-[Visit Namma Pathaneer](https://pathaneer.zonio.co.in/)
-
-*Some entries are ongoing product explorations; not every concept
-represents a publicly released product.*
+- Designing configurable, multi-tenant SaaS workflows
+- Role-based access and real-time notifications in business apps
+- Practical AI integration and automation, where it removes real work rather than adding novelty
+- React Native, alongside my existing Flutter work
 
 ## Engineering Interests
 
--   Backend architecture and API design
--   Database modelling and data integrity
--   SaaS and configurable business applications
--   Authentication, authorization, and role-based workflows
--   Real-time communication and notifications
--   Deployment, infrastructure, and application reliability
--   AI integration and automation
+Backend architecture and API design · Database modelling and data integrity · Authentication and authorization · Deployment and application reliability · Scalable software systems · Product engineering
 
 ## GitHub
 
-::: {align="center"}
-[![GitHub
-stats](https://github-readme-stats.vercel.app/api?username=GANESA14&show_icons=true&hide_border=true&theme=transparent)](https://github.com/GANESA14)
-[![Top
-languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GANESA14&layout=compact&hide_border=true&theme=transparent)](https://github.com/GANESA14)
-:::
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=GANESA14&show_icons=true&hide_border=false&bg_color=05070E&border_color=1B2233&title_color=7AA2F7&text_color=C9D1D9&icon_color=7AA2F7&border_radius=10" alt="GitHub stats" height="165" />
+  <img src="https://streak-stats.demolab.com?user=GANESA14&background=05070E&border=1B2233&stroke=1B2233&ring=7AA2F7&fire=7AA2F7&currStreakLabel=C9D1D9&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=6E7681&hide_border=false&border_radius=10" alt="GitHub streak" height="165" />
+</p>
 
 ## Connect
 
--   **Portfolio:** https://ganesa14.zonio.co.in/
--   **GitHub:** https://github.com/GANESA14
--   **Instagram:** https://www.instagram.com/savage_codee/
+[**Portfolio**](https://ganesa14.zonio.co.in/) · [**GitHub**](https://github.com/GANESA14) · [**Instagram**](https://www.instagram.com/savage_codee/)
 
-------------------------------------------------------------------------
-
-::: {align="center"}
-*Build with purpose. Keep learning. Make it useful.*
-:::
+<div align="center">
+<sub><i>Build with purpose. Keep learning. Make it useful.</i></sub>
+</div>
