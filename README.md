@@ -1,67 +1,58 @@
-<div align="center">
+<a href="https://ganesa14.zonio.co.in/"><img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/hero.svg" alt="Ganesh: software developer, backend engineer, product builder, founder of Zonio" width="100%" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=05070E&height=170&text=GANESH&fontColor=E6EDF3&fontSize=52&fontAlignY=42&desc=Backend-leaning%20full-stack%20developer%20%C2%B7%20Product%20builder&descColor=7AA2F7&descSize=16&descAlignY=66" alt="Ganesh — Backend-leaning full-stack developer and product builder" width="100%" />
+<br />
 
-**I like owning a problem end to end:** shaping the product, modelling the data, building the API, and shipping something people can actually use.
+<img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/h-about.svg" alt="About" width="100%" />
 
-[Portfolio](https://ganesa14.zonio.co.in/) · [GitHub](https://github.com/GANESA14) · [Instagram](https://www.instagram.com/savage_codee/)
+I'm a BCA graduate and software developer based in Coimbatore, India, and the founder of [Zonio](https://www.zonio.co.in).
 
-</div>
+My centre of gravity is the backend: APIs, relational data models, and the less glamorous parts of a product like authentication, roles, and deployment. I'm drawn to business software and SaaS, where the real challenge is building something that stays clear and maintainable as it grows.
 
----
+I like owning a problem end to end: shaping the product, modelling the data, building the API, and shipping something people can actually use. I learn by building, shipping, and fixing what I got wrong the first time.
 
-## About
+**Interests:** backend architecture · API design · database modelling · authentication and authorization · scalable systems · deployment and reliability · product engineering
 
-I'm a BCA graduate and software developer based in Coimbatore, India.
+<br />
 
-My centre of gravity is the backend: APIs, relational data models, and the less glamorous parts of a product like authentication, roles, and deployment. I'm drawn to business software and SaaS, where the real challenge is making a system that stays clear and maintainable as it grows.
+<img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/h-stack.svg" alt="Stack" width="100%" />
 
-I learn by building, shipping, and fixing what I got wrong the first time.
+<img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/stack.svg" alt="Go, PHP, CodeIgniter 4, JavaScript, React, Next.js, HTML, CSS, Flutter, React Native (exploring), PostgreSQL, Firebase, Linux, Nginx, Cloudflare, Git, GitHub, VS Code" width="100%" />
 
-## Stack
+<br />
 
-| | |
-|:--|:--|
-| **Backend** | <img src="https://skillicons.dev/icons?i=go,php,codeigniter&theme=dark" alt="Go, PHP, CodeIgniter 4" height="40" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css&theme=dark" alt="JavaScript, React, Next.js, HTML, CSS" height="40" /> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Flutter" height="40" /> &nbsp; *exploring React Native* |
-| **Data** | <img src="https://skillicons.dev/icons?i=postgres,firebase&theme=dark" alt="PostgreSQL, Firebase" height="40" /> |
-| **Infrastructure** | <img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare&theme=dark" alt="Linux, Nginx, Cloudflare" height="40" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" height="40" /> |
-
-## Selected Work
-
-| Product | What it is | Status |
-|:--|:--|:--|
-| **[Zonio](https://www.zonio.co.in/)** | A school-focused digital platform, built around simplifying communication and everyday workflows for educational institutions. | Public site |
-| **[Namma Pathaneer](https://pathaneer.zonio.co.in/)** | A web presence for a traditional pathaneer business, bringing a local product and brand online. | Public site |
-| **Orvex** | Office pantry ordering and administration, with employee and admin workflows, real-time updates, and role-based access. | Concept, in exploration |
-| **Fruitingo** | An organic-products commerce concept, with a maintainable backend foundation for a growing store. | Concept, in exploration |
-
-<sub>Not every entry is a released product. Some are ongoing explorations, and I'd rather label them honestly.</sub>
-
-## Currently Exploring
-
-- Designing configurable, multi-tenant SaaS workflows
-- Role-based access and real-time notifications in business apps
-- Practical AI integration and automation, where it removes real work rather than adding novelty
-- React Native, alongside my existing Flutter work
-
-## Engineering Interests
-
-Backend architecture and API design · Database modelling and data integrity · Authentication and authorization · Deployment and application reliability · Scalable software systems · Product engineering
-
-## GitHub
+<img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/h-work.svg" alt="Selected Work" width="100%" />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GANESA14&show_icons=true&hide_border=false&bg_color=05070E&border_color=1B2233&title_color=7AA2F7&text_color=C9D1D9&icon_color=7AA2F7&border_radius=10" alt="GitHub stats" height="165" />
-  <img src="https://streak-stats.demolab.com?user=GANESA14&background=05070E&border=1B2233&stroke=1B2233&ring=7AA2F7&fire=7AA2F7&currStreakLabel=C9D1D9&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=6E7681&hide_border=false&border_radius=10" alt="GitHub streak" height="165" />
+  <a href="https://www.zonio.co.in"><img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/card-zonio.svg" alt="Zonio: education technology platform" width="32%" /></a>
+  <a href="https://fruit-ingo.com/"><img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/card-fruitingo.svg" alt="FruitIngo: organic fruit e-commerce" width="32%" /></a>
+  <a href="https://pathaneer.zonio.co.in/"><img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/card-pathaneer.svg" alt="Namma Pathaneer: local business website" width="32%" /></a>
 </p>
 
-## Connect
+<br />
 
-[**Portfolio**](https://ganesa14.zonio.co.in/) · [**GitHub**](https://github.com/GANESA14) · [**Instagram**](https://www.instagram.com/savage_codee/)
+<img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/h-now.svg" alt="Currently Exploring" width="100%" />
 
-<div align="center">
-<sub><i>Build with purpose. Keep learning. Make it useful.</i></sub>
-</div>
+<img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/terminal.svg" alt="Currently exploring: configurable SaaS workflows, role-based access and real-time notifications, practical AI integration and automation, React Native alongside Flutter" width="100%" />
+
+<br />
+
+<img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/h-activity.svg" alt="Contribution Activity" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GANESA14/GANESA14/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GANESA14/GANESA14/output/github-snake.svg" />
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/GANESA14/GANESA14/output/github-snake-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+<img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/h-connect.svg" alt="Connect" width="100%" />
+
+<p align="center">
+  <a href="https://ganesa14.zonio.co.in/"><img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/btn-portfolio.svg" alt="Portfolio" height="56" /></a>
+  <a href="https://www.zonio.co.in"><img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/btn-zonio.svg" alt="Zonio" height="56" /></a>
+  <a href="https://github.com/GANESA14"><img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/btn-github.svg" alt="GitHub" height="56" /></a>
+  <a href="https://www.instagram.com/savage_codee/"><img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/btn-instagram.svg" alt="Instagram" height="56" /></a>
+</p>
+
+<img src="https://raw.githubusercontent.com/GANESA14/GANESA14/main/assets/footer.svg" alt="Build with purpose. Keep learning. Make it useful." width="100%" />
