@@ -1,5 +1,5 @@
 <p>
-  <a href="https://ganesa14.zonio.co.in/"><img src="assets/hero.svg" alt="Ganesh: software developer, backend engineer, founder of Zonio" width="100%" /></a>
+  <a href="https://ganesa.zonio.co.in/"><img src="assets/hero.svg" alt="Ganesh: software developer, backend engineer, founder of Zonio" width="100%" /></a>
 </p>
 
 <p align="center">
@@ -83,9 +83,9 @@
 </p>
 
 <p align="center">
-  <a href="https://ganesa14.zonio.co.in/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="56" /></a>
+  <a href="https://ganesa.zonio.co.in/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="56" /></a>
   <a href="https://www.zonio.co.in"><img src="assets/btn-zonio.svg" alt="Zonio" height="56" /></a>
-  <a href="https://github.com/GANESA14"><img src="assets/btn-github.svg" alt="GitHub" height="56" /></a>
+  <a href="https://github.com/ganesa"><img src="assets/btn-github.svg" alt="GitHub" height="56" /></a>
   <a href="https://www.instagram.com/savage_codee/"><img src="assets/btn-instagram.svg" alt="Instagram" height="56" /></a>
 </p>
 
